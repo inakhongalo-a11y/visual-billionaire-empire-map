@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+
+<rect width="1000" height="300" fill="#F7F4EC"/>
+<g transform="translate(70,75) scale(1.6)"><rect x="18" y="0" width="50" height="14" rx="3" fill="#181511"/>
+<rect x="10" y="20" width="66" height="14" rx="3" fill="#D9A13B"/>
+<rect x="14" y="40" width="62" height="14" rx="3" fill="#181511"/>
+<rect x="6" y="60" width="74" height="14" rx="3" fill="#181511"/>
+<rect x="0" y="80" width="86" height="14" rx="3" fill="#181511"/></g>
+<g transform="translate(270,76) scale(0.84)"><path transform="translate(0,0)" d="M0 0H76V26H51V100H25V26H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(90,0)" d="M0 0H26V38H52V0H78V100H52V62H26V100H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(182,0)" d="M0 0H64V24H26V39H58V61H26V76H64V100H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(300,0)" d="M0 0H70V26H26V37H70V100H0V74H44V63H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(384,0)" d="M0 0H76V26H51V100H25V26H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(474,0)" d="M0 0H80V100H54V63H26V100H0Z M26 24H54V39H26Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(568,0)" d="M0 0H70V26H26V74H70V100H0Z" fill="#181511" fill-rule="evenodd"/>
+<path transform="translate(652,0)" d="M0 0H26V35L50 0H78L45 48L78 100H50L26 64V100H0Z" fill="#181511" fill-rule="evenodd"/></g>
+<text x="273" y="226" font-family="Arial, Helvetica, &apos;Liberation Sans&apos;, sans-serif" font-size="24" font-weight="bold" letter-spacing="10.1" fill="#D9A13B" text-anchor="start">REAL VOICES.  REAL IMPACT.</text>
+
+</svg>
